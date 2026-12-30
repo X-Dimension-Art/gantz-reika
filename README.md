@@ -11,8 +11,8 @@
 | Computer | Phone | Action |
 |---|---|---|
 | Arrow keys or W A S D | Drag on the board, or the pad | 移動して線を引く / move and draw |
-| Space | Controller | 姿を消す / vanish |
-| Z | Gold button | じっくり / careful cut, double points |
+| Space | Green device | 透明 / vanish, leave a decoy |
+| Z | Gold button | ゆっくり / slow line, double points |
 
 Turn the sound on. Japanese and English.
 
