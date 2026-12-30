@@ -18,4 +18,4 @@ Turn the sound on. Japanese and English.
 
 ---
 
-Unofficial, non-commercial fan game (非公式・非商用). GANTZ is created by Hiroya Oku (奥浩哉). Fan-made by @X_DimensionNews. Some sound effects: elevenlabs.io
+Unofficial, non-commercial fan game (非公式・非商用). GANTZ is created by Hiroya Oku (奥浩哉). Fan-made by @X_DimensionNews. <sub><sup>Some sound effects generated with a free account on elevenlabs.io</sup></sub>
